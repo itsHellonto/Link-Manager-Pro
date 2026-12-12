@@ -10,5 +10,8 @@
 
 
 
-# MacArony :) <3
+# Hellonto and Cjiu :) <3
 
+What is this?
+
+-This is a Linkmanager where you can save Links and give them names and make lists ...
